@@ -1,6 +1,6 @@
 module github.com/omnistrate-oss/serverless-proxy
 
-go 1.26.0
+go 1.27.5
 
 require (
 	github.com/go-openapi/strfmt v0.27.4
